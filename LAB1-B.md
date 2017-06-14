@@ -5,6 +5,7 @@
 ### 1. Generate the following NLP tasks for the following sentence manually 
 
 Input:
+
 a. The dog saw John in the park 
 
 b. The little bear saw the fine fat trout in the rocky brook.
@@ -14,9 +15,11 @@ NLP Tasks:
 ### a. Part-of-speech (POS) tagger 
 
 For Input1:
- The: DT, dog: NN, saw: VBD, john: NN, in: IN, the: DT, park: NN
+
+The: DT, dog: NN, saw: VBD, john: NN, in: IN, the: DT, park: NN
 	 
-For Input2: 
+For Input2:
+ 
 The: DT, little: JJ, bear: NN, saw: VBD, the: DT, fine: JJ, fat: JJ, trout: NNS, in: IN, the: DT, rocky: JJ, 
 brook: NN	
 
@@ -36,6 +39,7 @@ bear - animal, trout -fish, rocky - misc, brook - water
 For Input1:
 
 No coreference found for animals since it contains a single statement.
+
 [CHAIN1-["The dog" in sentence 1], CHAIN2-["John in the park" in sentence 1], CHAIN3-["the park" in sentence 1]]
 
 
