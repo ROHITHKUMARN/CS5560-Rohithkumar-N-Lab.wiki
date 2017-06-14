@@ -35,10 +35,15 @@ bear - animal, trout -fish, rocky - misc, brook - water
 For Input1:
 
 No coreference found for animals since it contains a single statement.
+[CHAIN1-["The dog" in sentence 1], CHAIN2-["John in the park" in sentence 1], CHAIN3-["the park" in sentence 1]]
+
 
 For Input2:
 
 No coreference found for animals since it contains a single statement.
+
+[CHAIN1-["The little bear" in sentence 1], CHAIN2-["the fine fat trout in the rocky brook" in sentence 1], CHAIN3-["the rocky brook" in sentence 1]]
+
 
 
 
