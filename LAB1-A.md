@@ -4,6 +4,7 @@
 
  Create a Scala project In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
 
+
 ### TASK2
 
 In PyCharm using Python. Add any library to Python Interpreter and use it in your project
