@@ -1,1 +1,47 @@
-LAB1B
+# LAB Assignment1-B:
+
+## TASK1:
+
+### 1. Generate the following NLP tasks for the following sentence manually 
+
+Input:
+a. The dog saw John in the park 
+b. The little bear saw the fine fat trout in the rocky brook.
+
+NLP Tasks:
+
+### a. Part-of-speech (POS) tagger 
+
+For Input1:
+ The: DT, dog: NN, saw: VBD, john: NN, in: IN, the: DT, park: NN
+	 
+For Input2: 
+The: DT, little: JJ, bear: NN, saw: VBD, the: DT, fine: JJ, fat: JJ, trout: NNS, in: IN, the: DT, rocky: JJ, 
+brook: NN	
+
+
+### b. Named entity recognizer (NER) 
+
+For Input1:
+
+dog:animal, john:person, park: place
+ 
+For Input2:
+
+bear - animal, trout -fish, rocky - misc, brook - water
+
+### c. Co-reference resolution system
+
+For Input1:
+
+No coreference found for animals since it contains a single statement.
+
+For Input2:
+
+No coreference found for animals since it contains a single statement.
+
+
+
+
+
+
