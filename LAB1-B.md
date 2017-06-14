@@ -100,7 +100,32 @@ Sample:
 
 Sentiment-score of this data is negative
 
+# TASK-3
 
+Create a simple question answering system as an extension of the dataset and tasks done in (2).
+
+#output:
+
+Sample:
+
+Enter 1 to ask questions
+Enter 0 to exit
+1
+Please enter Question....!
+what location are mentioned in data
+[San, Los, New, Francisco, Chicago, Atlanta, York, CHICAGO, Denver, Angeles, Dallas]
+Enter 1 to ask questions
+Enter 0 to exit
+1
+Please enter Question....!
+when is the price change effected date
+[Thursday, Friday]
+Enter 1 to ask questions
+Enter 0 to exit
+1
+Please enter Question....!
+who is spokes person of united airlines
+[Wagner, Tim]
 
 
 
