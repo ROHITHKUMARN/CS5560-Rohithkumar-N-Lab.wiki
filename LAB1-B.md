@@ -49,6 +49,23 @@ No coreference found for animals since it contains a single statement.
 
 [CHAIN1-["The little bear" in sentence 1], CHAIN2-["the fine fat trout in the rocky brook" in sentence 1], CHAIN3-["the rocky brook" in sentence 1]]
 
+##TASK-2
+
+Create a NLP project for the following tasks using 
+
+CoreNLPInput: Choose Dataset from the sheets
+
+NLP Tasks:
+a. Part-of-speech (POS) tagger
+
+b. Named entity recognizer (NER) 
+
+c. Co-reference resolution system 
+
+d. Sentiment Analysis 
+
+
+
 
 
 
