@@ -6,6 +6,7 @@
 
 Input:
 a. The dog saw John in the park 
+
 b. The little bear saw the fine fat trout in the rocky brook.
 
 NLP Tasks:
