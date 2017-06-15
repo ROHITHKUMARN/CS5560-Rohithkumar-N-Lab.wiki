@@ -35,6 +35,8 @@ a. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
 b. Add some useful information about your project from analytics graph to Wiki Page.
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment1/Documentation/ISSues.png)
+
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment1/Documentation/BD.png)
 
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment1/Documentation/VG1.png)
