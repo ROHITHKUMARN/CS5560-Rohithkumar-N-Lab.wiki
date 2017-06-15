@@ -6,17 +6,30 @@ The goal of this course is to introduce theoretical and practical aspects of kno
 
 ### Topics: 
 .	Knowledge Engineering for Big Data
+
 .	Knowledge Discovery for Big Data
+
 •	Natural Language Process (NLP) 
+
 •	Information Retrieval & Information Extraction
+
 •	Machine Learning: Shallow Learning and Deep Learning (Text Classification)
+
 •	Tools: Cloudera/Spark MLlib, TensorFlow, CoreNLP, OpenIE
+
 .	Knowledge Representation & Processing
+
 •	Ontologies and Semantic Web: RDF, RDFS, OWL
+
 •	Query, Reasoning with Ontologies (SPARQL, SWRL)
+
 •	Tools for Knowledge creation: Protégé, OWL API, Face++, Racer
+
 .	Intelligent Applications
+
 •	Question and Answering Systems
+
 •	Tools: IBM Watson Services, Amazon ML Services, AlchemyAPI
+
 
 
