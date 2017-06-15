@@ -65,6 +65,10 @@ c. Co-reference resolution system
 
 d. Sentiment Analysis 
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment1/Documentation/1b2A.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment1/Documentation/1B2B.png)
+
 ## Output:
 
 Sample:
@@ -103,6 +107,13 @@ Sentiment-score of this data is negative
 # TASK-3
 
 Create a simple question answering system as an extension of the dataset and tasks done in (2).
+
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment1/Documentation/QA1.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment1/Documentation/QA2.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment1/Documentation/QA3.png)
 
 #output:
 
