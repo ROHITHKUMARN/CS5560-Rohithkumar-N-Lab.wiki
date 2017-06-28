@@ -19,10 +19,72 @@ Doc#4: The little bear caught a fish in the rocky brook.
 ### Tasks:
 
 a.Find out the top TF-IDF words for the above input
+fine 0.9162907318741551
+started 0.9162907318741551
+park 0.9162907318741551
+John. 0.9162907318741551
+fat 0.9162907318741551
+caught 0.9162907318741551
+chasing 0.9162907318741551
+fish 0.9162907318741551
+a 0.9162907318741551
+trout 0.9162907318741551
+John 0.9162907318741551
+rocky 0.5108256237659907
+little 0.5108256237659907
+saw 0.5108256237659907
+brook. 0.5108256237659907
+bear 0.5108256237659907
+dog 0.5108256237659907
+in 0.22314355131420976
+the 0.22314355131420976
+The 0.0
 
 b.Find out the top TF-IDF words for the lemmatized input
+fine 0.9162907318741551
+park 0.9162907318741551
+fat 0.9162907318741551
+catch 0.9162907318741551
+fish 0.9162907318741551
+chase 0.9162907318741551
+start 0.9162907318741551
+a 0.9162907318741551
+trout 0.9162907318741551
+see 0.5108256237659907
+rocky 0.5108256237659907
+little 0.5108256237659907
+brook 0.5108256237659907
+John 0.5108256237659907
+bear 0.5108256237659907
+dog 0.5108256237659907
+. 0.22314355131420976
+in 0.22314355131420976
+the 0.0
 
 c.Find out the top TF-IDF words for the n-gram based input
+fat trout 0.9162907318741551
+caught a 0.9162907318741551
+bear caught 0.9162907318741551
+fine fat 0.9162907318741551
+the park 0.9162907318741551
+the fine 0.9162907318741551
+dog saw 0.9162907318741551
+trout in 0.9162907318741551
+saw the 0.9162907318741551
+bear saw 0.9162907318741551
+started chasing 0.9162907318741551
+a fish 0.9162907318741551
+John in 0.9162907318741551
+fish in 0.9162907318741551
+saw John 0.9162907318741551
+dog started 0.9162907318741551
+chasing John. 0.9162907318741551
+The dog 0.5108256237659907
+the rocky 0.5108256237659907
+rocky brook. 0.5108256237659907
+little bear 0.5108256237659907
+The little 0.5108256237659907
+in the 0.22314355131420976
 
 
 Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
@@ -34,9 +96,15 @@ Write a simple spark program to read a dataset and find the W2V Synonyms for the
 
 a.Try without NLP
 
+
+
 b.Try with Lemmatization
 
+
+
 c.Try with NGramsCompare the results from (a), (b) and (c) 
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment3/Documentation/w2vlemma.png)
 
 
 ### 3.Take home Question
