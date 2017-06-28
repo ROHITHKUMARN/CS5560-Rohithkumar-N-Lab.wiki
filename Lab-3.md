@@ -18,7 +18,7 @@ Doc#4: The little bear caught a fish in the rocky brook.
 
 ### Tasks:
 
-a.Find out the top TF-IDF words for the above input
+### a.Find out the top TF-IDF words for the above input
 fine 0.9162907318741551
 started 0.9162907318741551
 park 0.9162907318741551
@@ -40,7 +40,8 @@ in 0.22314355131420976
 the 0.22314355131420976
 The 0.0
 
-b.Find out the top TF-IDF words for the lemmatized input
+### b.Find out the top TF-IDF words for the lemmatized input
+
 fine 0.9162907318741551
 park 0.9162907318741551
 fat 0.9162907318741551
@@ -61,7 +62,8 @@ dog 0.5108256237659907
 in 0.22314355131420976
 the 0.0
 
-c.Find out the top TF-IDF words for the n-gram based input
+### c.Find out the top TF-IDF words for the n-gram based input
+
 fat trout 0.9162907318741551
 caught a 0.9162907318741551
 bear caught 0.9162907318741551
@@ -113,3 +115,5 @@ Create a simple question answering system as an extension of the dataset and tas
 Continuation from Tutorial 
 
 2. Question Answering system should be able to enrich the questions and answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment3/Documentation/QA.png)
