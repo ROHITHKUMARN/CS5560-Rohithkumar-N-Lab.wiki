@@ -151,6 +151,9 @@ in the 0.22314355131420976
 
 Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment3/Documentation/tfidfmr.jpeg)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment3/Documentation/w2vmr.jpeg)
 
 ### 2.In Class Question
 
@@ -158,16 +161,31 @@ Write a simple spark program to read a dataset and find the W2V Synonyms for the
 
 a.Try without NLP
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment3/Documentation/w2vot.png)
 
+Synonyms for : Tims  Wagner
+
+he 8.89856837528075E-4
+spokesperson. 8.748549087219365E-4
 
 b.Try with Lemmatization
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment3/Documentation/w2vlemma.png)
 
+Synonyms for : final
+
+complete 7.774120465481395E-4
+
+end 7.401676544272775E-4
 
 c.Try with NGramsCompare the results from (a), (b) and (c) 
 
-![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment3/Documentation/w2vlemma.png)
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment3/Documentation/w2vngram.png)
 
+Synonyms for : the dog
+
+start chase 9.915013633335034E-4
+dog saw 9.78264795404179E-4
 
 ### 3.Take home Question
 
