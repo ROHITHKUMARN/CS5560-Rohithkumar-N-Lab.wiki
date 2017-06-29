@@ -195,3 +195,44 @@ Continuation from Tutorial
 2. Question Answering system should be able to enrich the questions and answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
 
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment3/Documentation/QA.png)
+
+#output:
+
+Sample:
+
+Enter 1 to ask questions
+
+Enter 0 to exit
+
+1
+
+Please enter Question....!
+
+what location are mentioned in data
+
+San Francisco, Los Angeles, New York, Chicago, Atlanta, CHICAGO, Denver,Dallas
+
+Enter 1 to ask questions
+
+Enter 0 to exit
+
+1
+
+Please enter Question....!
+
+when is the price change effected date
+
+Thursday
+
+Enter 1 to ask questions
+
+Enter 0 to exit
+
+1
+
+Please enter Question....!
+
+who is spokes person of united airlines
+
+Wagner, Tim
+
