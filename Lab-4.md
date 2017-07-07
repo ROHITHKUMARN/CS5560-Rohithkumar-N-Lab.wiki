@@ -114,6 +114,7 @@ automobile
 d.Group the Data into LDA in below given pipeline and compare results
 
 i.Data=>LDA
+
 Corpus summary:
 	 Training set size: 417 documents
 	 Vocabulary size: 1217 terms
@@ -124,6 +125,9 @@ Finished training LDA model.  Summary:
 	 Training data average log likelihood: -34.34147758111222
 
 20 topics:
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment4/output/Results1.txt)
+
 
 ii.Data=> NLP =>LDA
 
