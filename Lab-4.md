@@ -126,8 +126,7 @@ Finished training LDA model.  Summary:
 
 20 topics:
 
-![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment4/output/Results1.txt)
-
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment4/Documentation/data_lda.png)
 
 ii.Data=> NLP =>LDA
 
@@ -140,6 +139,7 @@ Finished training LDA model.  Summary:
 	 Training time: 8.784446851 sec
 	 Training data average log likelihood: -31.725881792584097
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment4/Documentation/data_NLP_LDA.png)
 
 iii.Data=>NLP=>StopWord=>LDA
 
@@ -154,6 +154,7 @@ Finished training LDA model.  Summary:
 
 20 topics:
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment4/Documentation/data_NLP_SP_LDA.png)
 
 iv.Data=>NLP=>StopWord=>TFIDF=>LDA
 
@@ -168,6 +169,7 @@ Finished training LDA model.  Summary:
 
 20 topics:
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment4/Documentation/data_nlp_sp_tfidf.png)
 
 Report your insights on each of the task.
 
@@ -257,6 +259,8 @@ or the Yahoo AnswerDemo (https://answers.yahoo.com/). See additional details bas
 
   Inspire others,are,benefits,0.5855353624537981 
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment4/Documentation/s1.png)
+
 ### Welcome to question answering system
 
 Please enter your question,Enter Bye to Quit
@@ -296,3 +300,5 @@ Triplet related to Elliptical and machine
   Machine,are,used,1.0
 
   Machine,used,Treadmill,1.0  
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment4/Documentation/s2.png)
