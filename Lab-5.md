@@ -148,3 +148,19 @@ Confusion matrix:
 3.0  0.0  0.0  1.0  
 
 Accuracy: 0.2
+
+# Clustering and Classification  techniques on Yahoo-QA dataset and My own dataset
+
+###  K-Means Clustering:
+
+
+###  LDA Clustering:
+
+Classification of QA dataset
+
+
+
+
+
+
+
