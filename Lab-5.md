@@ -7,7 +7,7 @@ Conduct  and compare K-Means vs LDA
 
 Given Different Feature Vectors
 
-FV1: Data => NLP => TF==> Feature Vector 
+## FV1: Data => NLP => TF==> Feature Vector 
 
 ### 1)Random Forest 
 
@@ -52,9 +52,9 @@ Confusion matrix:
 
 Accuracy: 0.4
 
-### 2
+## 2
 
-FV2: Data => NLP => TFIDF => Feature Vector 
+## FV2: Data => NLP => TFIDF => Feature Vector 
 
 ### 1)Random Forest
  
@@ -102,9 +102,9 @@ Confusion matrix:
 Accuracy: 0.4
 
 
-### 3: 
+## 3: 
 
-FV3: Data => TFIDF  => Feature Vector
+### FV3: Data => TFIDF  => Feature Vector
 
 1)Random Forest 
 
@@ -120,8 +120,19 @@ Confusion matrix:
 
 Accuracy: 0.2
 
-2)Naïve Bayes 
+### 2)Naïve Bayes 
 
+Confusion matrix:
+
+3.0  0.0  0.0  0.0  
+
+3.0  0.0  0.0  1.0  
+
+3.0  0.0  0.0  1.0 
+ 
+0.0  0.0  0.0  4.0 
+ 
+Accuracy: 0.4666666666666667
 
 
 ### 3)Decision Tree
