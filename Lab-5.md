@@ -1,1 +1,139 @@
-hi
+## Clustering
+
+Conduct  and compare K-Means vs LDA 
+
+
+## Classification
+
+Given Different Feature Vectors
+
+FV1: Data => NLP => TF==> Feature Vector 
+
+### 1)Random Forest 
+
+Confusion matrix:
+
+2.0  1.0  0.0  0.0  
+
+1.0  0.0  1.0  2.0  
+
+2.0  0.0  1.0  1.0  
+
+0.0  0.0  0.0  4.0  
+
+Accuracy: 0.4666666666666667
+
+### 2)Naïve Bayes 
+
+Confusion matrix:
+
+1.0  0.0  1.0  1.0  
+
+0.0  2.0  0.0  2.0  
+
+0.0  0.0  1.0  3.0  
+
+0.0  0.0  0.0  4.0  
+
+Accuracy: 0.5333333333333333
+
+
+### 3)Decision Tree
+
+Confusion matrix:
+
+1.0  2.0  0.0  0.0  
+
+3.0  0.0  1.0  0.0  
+
+1.0  1.0  1.0  1.0  
+
+0.0  0.0  0.0  4.0  
+
+Accuracy: 0.4
+
+### 2
+
+FV2: Data => NLP => TFIDF => Feature Vector 
+
+### 1)Random Forest
+ 
+Confusion matrix:
+
+2.0  0.0  1.0  0.0  
+
+0.0  0.0  1.0  3.0  
+
+0.0  0.0  1.0  3.0  
+
+0.0  0.0  0.0  4.0  
+
+Accuracy: 0.4666666666666667
+
+
+### 2)Naïve Bayes 
+
+Confusion matrix:
+
+1.0  0.0  0.0  2.0  
+
+1.0  0.0  0.0  3.0  
+
+0.0  0.0  0.0  4.0  
+
+0.0  0.0  0.0  4.0  
+
+Accuracy: 0.3333333333333333
+
+
+
+### 3)Decision Tree
+
+Confusion matrix:
+
+1.0  2.0  0.0  0.0  
+
+3.0  0.0  1.0  0.0 
+ 
+1.0  1.0  1.0  1.0  
+
+0.0  0.0  0.0  4.0 
+ 
+Accuracy: 0.4
+
+
+### 3: 
+
+FV3: Data => TFIDF  => Feature Vector
+
+1)Random Forest 
+
+Confusion matrix:
+
+1.0  0.0  1.0  1.0  
+
+1.0  0.0  2.0  1.0  
+
+0.0  0.0  2.0  2.0  
+
+4.0  0.0  0.0  0.0  
+
+Accuracy: 0.2
+
+2)Naïve Bayes 
+
+
+
+### 3)Decision Tree
+
+Confusion matrix:
+
+1.0  0.0  1.0  1.0 
+ 
+1.0  0.0  2.0  1.0  
+
+1.0  0.0  1.0  2.0  
+
+3.0  0.0  0.0  1.0  
+
+Accuracy: 0.2
