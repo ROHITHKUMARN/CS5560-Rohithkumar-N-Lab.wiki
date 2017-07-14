@@ -166,6 +166,6 @@ Classification of QA dataset
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClusteringLDA.png)
 
 
-
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClassifcation.png)
 
 
