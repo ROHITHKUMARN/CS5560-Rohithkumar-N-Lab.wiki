@@ -189,17 +189,26 @@ Accuracy: 0.2
 
 ### Q&A System:
 
+### Question1:
+
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/Q1.png)
+
+Answers:
 
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/A1.png)
 
+### Question2:
+
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/Q2.png)
+
+Answers: 
 
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/A2.png)
 
+### Question3:
+
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/Q3.png)
 
+Answers:
+
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/A3.png)
-
-
-
