@@ -20,6 +20,8 @@ Given below are the outputs measuring accuracy and confusion matrix using differ
 
  ### *  1)Random Forest 
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/rt_tf_fv.png)
+
  Confusion matrix:
 
  2.0  1.0  0.0  0.0  
@@ -33,6 +35,8 @@ Given below are the outputs measuring accuracy and confusion matrix using differ
  Accuracy: 0.4666666666666667
 
  ### * 2)Naïve Bayes 
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/nb_tf_fv.png)
 
  Confusion matrix:
 
@@ -48,6 +52,8 @@ Given below are the outputs measuring accuracy and confusion matrix using differ
 
 
  ### *  3)Decision Tree
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/tf_dt_fv.png)
 
 Confusion matrix:
 
@@ -65,6 +71,8 @@ Confusion matrix:
 
 ### *  1)Random Forest
  
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/rt_tfidf_fv.png)
+
 Confusion matrix:
 
 2.0  0.0  1.0  0.0  
@@ -79,6 +87,8 @@ Accuracy: 0.4666666666666667
 
 
 ### * 2)Naïve Bayes 
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/nb_tv_fv.png)
 
 Confusion matrix:
 
@@ -96,6 +106,8 @@ Accuracy: 0.3333333333333333
 
 ### *  3)Decision Tree
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/tfidf_DT_fv.png)
+
 Confusion matrix:
 
 1.0  2.0  0.0  0.0  
@@ -112,6 +124,8 @@ Accuracy: 0.4
 
 ### * 1)Random Forest 
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/rt_data_fv.png)
+
 Confusion matrix:
 
 1.0  0.0  1.0  1.0  
@@ -126,6 +140,8 @@ Accuracy: 0.2
 
 ### * 2)Naïve Bayes 
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/nb_data_fv.png)
+
 Confusion matrix:
 
 3.0  0.0  0.0  0.0  
@@ -139,6 +155,8 @@ Confusion matrix:
 Accuracy: 0.4666666666666667
 
 ### * 3)Decision Tree
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/dt_data_fv.png)
 
 Confusion matrix:
 
