@@ -12,60 +12,60 @@ Below are the output screens showing LDA and K-means clustering
 
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/Kmeans.png)
 
-###  Classification
+### #  Classification
 
 Given below are the outputs measuring accuracy and confusion matrix using different Feature Vectors as below:
 
 ## FV1: Data => NLP => TF==> Feature Vector 
 
-### 1)Random Forest 
+ ### 1)Random Forest 
+
+* 1. Confusion matrix:
+
+ 2.0  1.0  0.0  0.0  
+
+ 1.0  0.0  1.0  2.0  
+
+ 2.0  0.0  1.0  1.0  
+
+ 0.0  0.0  0.0  4.0  
+
+ Accuracy: 0.4666666666666667
+
+ * ### 2)Naïve Bayes 
+
+ Confusion matrix:
+
+  1.0  0.0  1.0  1.0  
+
+ 0.0  2.0  0.0  2.0  
+
+ 0.0  0.0  1.0  3.0  
+
+ 0.0  0.0  0.0  4.0  
+
+ Accuracy: 0.5333333333333333
+
+
+* ### 3)Decision Tree
 
 Confusion matrix:
 
-2.0  1.0  0.0  0.0  
+ 1.0  2.0  0.0  0.0  
 
-1.0  0.0  1.0  2.0  
+ 3.0  0.0  1.0  0.0  
 
-2.0  0.0  1.0  1.0  
+ 1.0  1.0  1.0  1.0  
 
-0.0  0.0  0.0  4.0  
+ 0.0  0.0  0.0  4.0  
 
-Accuracy: 0.4666666666666667
-
-### 2)Naïve Bayes 
-
-Confusion matrix:
-
-1.0  0.0  1.0  1.0  
-
-0.0  2.0  0.0  2.0  
-
-0.0  0.0  1.0  3.0  
-
-0.0  0.0  0.0  4.0  
-
-Accuracy: 0.5333333333333333
-
-
-### 3)Decision Tree
-
-Confusion matrix:
-
-1.0  2.0  0.0  0.0  
-
-3.0  0.0  1.0  0.0  
-
-1.0  1.0  1.0  1.0  
-
-0.0  0.0  0.0  4.0  
-
-Accuracy: 0.4
+ Accuracy: 0.4
 
 ## 2
 
 ## FV2: Data => NLP => TFIDF => Feature Vector 
 
-### 1)Random Forest
+###*  1)Random Forest
  
 Confusion matrix:
 
@@ -80,7 +80,7 @@ Confusion matrix:
 Accuracy: 0.4666666666666667
 
 
-### 2)Naïve Bayes 
+### * 2)Naïve Bayes 
 
 Confusion matrix:
 
@@ -96,7 +96,7 @@ Accuracy: 0.3333333333333333
 
 
 
-### 3)Decision Tree
+### *  3)Decision Tree
 
 Confusion matrix:
 
@@ -115,7 +115,7 @@ Accuracy: 0.4
 
 ### FV3: Data => TFIDF  => Feature Vector
 
-1)Random Forest 
+* 1)Random Forest 
 
 Confusion matrix:
 
@@ -129,7 +129,7 @@ Confusion matrix:
 
 Accuracy: 0.2
 
-### 2)Naïve Bayes 
+* ### 2)Naïve Bayes 
 
 Confusion matrix:
 
@@ -144,7 +144,7 @@ Confusion matrix:
 Accuracy: 0.4666666666666667
 
 
-### 3)Decision Tree
+* ### 3)Decision Tree
 
 Confusion matrix:
 
