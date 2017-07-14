@@ -12,7 +12,7 @@ Below are the output screens showing LDA and K-means clustering
 
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/Kmeans.png)
 
- #  Classification
+ #  Classification 💯 
 
 Given below are the outputs measuring accuracy and confusion matrix using different Feature Vectors as below:
 
@@ -170,7 +170,7 @@ Confusion matrix:
 
 Accuracy: 0.2
 
-# Clustering and Classification  techniques on Yahoo-QA dataset and My own dataset
+# Clustering and Classification  techniques on Yahoo-QA dataset and My own dataset 💯 
 
 ## Clustering
 
@@ -183,8 +183,8 @@ Accuracy: 0.2
 
  ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClusteringLDA.png)
 
-# Classification
+##  Classification
 
-* ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClassifcation.png)
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClassifcation.png)
 
 
