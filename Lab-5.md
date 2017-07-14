@@ -108,10 +108,7 @@ Confusion matrix:
  
 Accuracy: 0.4
 
-
-## 3: 
-
-### FV3: Data => TFIDF  => Feature Vector
+## FV3: Data => TFIDF  => Feature Vector
 
 ### * 1)Random Forest 
 
