@@ -172,21 +172,19 @@ Accuracy: 0.2
 
 # Clustering and Classification  techniques on Yahoo-QA dataset and My own dataset
 
-###  K-Means Clustering:
+## Clustering
 
-![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/Kmeans.png)
+* ###  K-Means Clustering:
 
-###  LDA Clustering:
-
-Classification of QA dataset
-
-![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/LDA.png)
-
-![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClustering.png)
-
-![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClusteringLDA.png)
+ ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClustering.png)
 
 
-![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClassifcation.png)
+* ### LDA CLustering
+
+ ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClusteringLDA.png)
+
+# Classification
+
+* ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/YahooClassifcation.png)
 
 
