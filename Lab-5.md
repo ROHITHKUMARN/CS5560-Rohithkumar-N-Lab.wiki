@@ -1,11 +1,20 @@
-## Clustering
+#  Clustering
 
-Conduct  and compare K-Means vs LDA 
+Conduct and compare K-Means vs LDA 💯 
 
+Below are the output screens showing LDA and K-means clustering
 
-## Classification
+* ### LDA
 
-Given Different Feature Vectors
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/LDA.png)
+
+* ### K-means
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment5/Documentation/Kmeans.png)
+
+###  Classification
+
+Given below are the outputs measuring accuracy and confusion matrix using different Feature Vectors as below:
 
 ## FV1: Data => NLP => TF==> Feature Vector 
 
