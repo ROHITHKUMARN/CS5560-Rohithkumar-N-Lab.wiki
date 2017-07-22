@@ -44,4 +44,16 @@ b. Yahoo! Answer data (The training data contains 2,698 questions, already label
 
 ii. Create a sample triplet set from your data based on the object and data properties in your ontology and populate it. Formulate 5 valid and informative queries and execute them. Report the results Visualize ontologies and report them from (i) and (ii) questions
 
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/LabAssignment%206/Documentation/Travel.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/LabAssignment%206/Documentation/Q1.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/LabAssignment%206/Documentation/Q2.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/LabAssignment%206/Documentation/Q3.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/LabAssignment%206/Documentation/Q4.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/LabAssignment%206/Documentation/Q5.png)
+
 
