@@ -2,8 +2,38 @@ Lab 7 Assignment:
 
 1. In Class Questions
 
-Generate a knowledge graph (ontology learning) as explained in tutorial in the following manner. i. Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing at
-least 5 classes ii. Create properties by specifying domains (subjects) and ranges (objects) (at least 5 properties)iii. Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances)iv. Generate a knowledge graph including new Individuals and new Triplets by the execution of the knowledge graph generation program.v. Design at least 5 questions and  execute the DL queries with your new knowledge graphv
+Generate a knowledge graph (ontology learning) as explained in tutorial in the following manner.
+
+ i. Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing at
+least 5 classes
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/classes.png)
+
+
+ii. Create properties by specifying domains (subjects) and ranges (objects) (at least 5 properties)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/Props.png)
+
+iii. Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances)
+
+   ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/Individuals.png)
+                        
+
+iv. Generate a knowledge graph including new Individuals and new Triplets by the execution of the knowledge graph generation program.
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/Owlfile.png)
+
+v. Design at least 5 questions and  execute the DL queries with your new knowledge graph
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/q1.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/q2.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/q3.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/q4.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/q6.png)
 
 i. Visualize ontologies and report about your results/observations from the steps 1-5
 
