@@ -138,7 +138,66 @@ iii. Formulate at least 10 valid and informative queries, implement them using D
 
 iv. Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets at https://umkc.box.com/s/4cvpv05cxets8jb2t5qf5vqvwoyrgxe3 (at least 3 categories)
 
+Cluster 1:
+
+(Obesity,Obesity,Causes,LungNeutrophilia)
+(Obesity,Obesity,IsAssociatedWith,IncreasedSeverity)
+(LinkObesity,LinkObesity,IsWith,IncreasedPrevalenceOfSinonasalDisease)
+(Obesity,Obesity,IsAssociatedWith,IncreasedSeverityOfSinonasalDisease)
+(Obesity,Obesity,Is,Associated)
+(Obesity,Obesity,IsAssociatedWith,SeverityOfDisease)
+(Obesity,Obesity,IsAssociatedWith,SeverityOfSinonasalDisease)
+(Obesity,Obesity,IsAssociatedWith,Severity)
+(Obesity,Obesity,IsAssociatedWith,IncreasedSeverityOfDisease)
+
+LDA for Cluster 1:
+
+Corpus summary:
+	 Training set size: 9 documents
+	 Vocabulary size: 9 terms
+	 Training set size: 9 tokens
+	 Preprocessing time: 2.080509817 sec
+
+Finished training LDA model.  Summary:
+	 Training time: 5.198405522 sec
+	 Training data average log likelihood: -1.9418316856741944
+
+1 topics:
+TOPIC_0;(Obesity,Obesity,Is,Associated);0.25491136480050636
+TOPIC_0;(Obesity,Obesity,IsAssociatedWith,IncreasedSeverityOfDisease);0.22329619487014404
+TOPIC_0;(Obesity,Obesity,IsAssociatedWith,SeverityOfDisease);0.22329619487014404
+TOPIC_0;(Obesity,Obesity,IsAssociatedWith,IncreasedSeverity);0.14924812272960278
+TOPIC_0;(Obesity,Obesity,IsAssociatedWith,IncreasedSeverityOfSinonasalDisease);0.14924812272960278
+
 Visualize ontologies and report your results and observations on  (i), (ii), (iii), (iv) questions
+
+Cluster 2:
+
+(SinonasalDisease,SinonasalDisease,CanContributeTo,AsthmaControl)
+(DiagnosticCriteria,DiagnosticCriteria,Should,ShouldDescriptive)
+(Disease,Disease,CanContributeTo,PoorAsthmaControl)
+(Disease,Disease,CanContributeTo,AsthmaControl)
+(SinonasalDiseaseSymptoms,SinonasalDiseaseSymptoms,IsWith,IncreasedAsthmaSeverity)
+(SinonasalDisease,SinonasalDisease,CanContributeTo,PoorAsthmaControl)
+(DiagnosticCriteria,DiagnosticCriteria,Avoid,AttributionOfCausality)
+
+LDA for Cluster 2:
+
+Corpus summary:
+	 Training set size: 7 documents
+	 Vocabulary size: 7 terms
+	 Training set size: 7 tokens
+	 Preprocessing time: 1.927726375 sec
+
+Finished training LDA model.  Summary:
+	 Training time: 4.972805106 sec
+	 Training data average log likelihood: -1.3718999933010225
+
+1 topics:
+TOPIC_0;(SinonasalDiseaseSymptoms,SinonasalDiseaseSymptoms,IsWith,IncreasedAsthmaSeverity);0.3051858709562413
+TOPIC_0;(DiagnosticCriteria,DiagnosticCriteria,Should,ShouldDescriptive);0.28789963443543704
+TOPIC_0;(SinonasalDisease,SinonasalDisease,CanContributeTo,PoorAsthmaControl);0.20345724730416084
+TOPIC_0;(DiagnosticCriteria,DiagnosticCriteria,Avoid,AttributionOfCausality);0.20345724730416084
 
 
 ### Stanford dataset
