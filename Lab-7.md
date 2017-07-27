@@ -58,10 +58,6 @@ Visualize ontologies and report your results and observations on  (i), (ii), (ii
 ### My dataset
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/camera.png)
 
-### Yahoo dataset
-
-![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/travel.png)
-
 ### Stanford dataset
 ![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/sport.png)
 
