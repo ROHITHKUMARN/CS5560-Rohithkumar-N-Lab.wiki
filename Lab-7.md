@@ -54,3 +54,16 @@ iii. Formulate at least 10 valid and informative queries, implement them using D
 iv. Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets at https://umkc.box.com/s/4cvpv05cxets8jb2t5qf5vqvwoyrgxe3 (at least 3 categories)
 
 Visualize ontologies and report your results and observations on  (i), (ii), (iii), (iv) questions
+
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/Yahoo.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/Yahoo2.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/camera.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/travel.png)
+
+![](https://github.com/ROHITHKUMARN/CS5560-Rohithkumar-N-Lab/blob/master/LabAssignments/Lab%20Assignment7/Documentation/sport.png)
+
+
